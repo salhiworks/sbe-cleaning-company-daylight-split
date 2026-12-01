@@ -1,0 +1,41 @@
+{
+  "name": "clearday-cleaning-starter",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Clearday — a bright, two-way (home and workplace) website for a cleaning company, on the Service Business Engine.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:demo": "vite --mode demo",
+    "build": "tsc --noEmit && vite build",
+    "build:demo": "tsc --noEmit && vite build --mode demo",
+    "serve": "node scripts/serve.mjs dist --port 4183",
+    "verify:engine": "node scripts/verify-engine.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "test:a11y": "playwright test tests/a11y.spec.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "5.3.0",
+    "@fontsource-variable/lexend": "5.3.0",
+    "@profitstudio/service-business-engine": "1.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@playwright/test": "1.65.0",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "typescript": "6.0.3",
+    "vite": "8.3.8"
+  },
+  "overrides": {
+    "playwright-core": "1.65.0"
+  }
+}

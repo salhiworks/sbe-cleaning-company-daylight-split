@@ -1,0 +1,94 @@
+#!/usr/bin/env node
+// Turns the starter's photo masters — real stock photographs (Pexels licence),
+// kept OUTSIDE the repository (PHOTOS.md) — into the files the website serves:
+// AVIF and WebP at three or four widths, plus the art-directed crops a layout
+// needs. Writes public/photos/ and src/site/photos.generated.ts (the registry
+// the site and the demo read), from photos.json.
+//
+//   npm install --no-save sharp@0.34.5      (once: the image tool, not part of the website)
+//   node scripts/process-photos.mjs --masters <folder with the masters>
+//
+// Deterministic for the same masters and the same sharp version; prints the
+// SHA-256 of every master so PHOTOS.md / photos.provenance.json can record
+// exactly what was processed. Every file carries its credit (photographer,
+// source page, licence) in XMP. The only retouching is non-generative: a light
+// blur over a small brand mark or printed label (`retouch` in photos.json).
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+let sharp;
+try {
+  sharp = (await import('sharp')).default;
+} catch {
+  console.error('This script needs the image tool sharp. Install it once, without adding it to the website:');
+  console.error('  npm install --no-save sharp@0.34.5');
+  process.exit(2);
+}
+const mastersAt = process.argv.indexOf('--masters');
+if (mastersAt < 0 || !process.argv[mastersAt + 1]) {
+  console.error('usage: node scripts/process-photos.mjs --masters <folder>');
+  process.exit(2);
+}
+const starter = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const masters = path.resolve(process.argv[mastersAt + 1]);
+const spec = JSON.parse(fs.readFileSync(path.join(starter, 'photos.json'), 'utf8'));
+const out = path.join(starter, 'public', 'photos');
+fs.rmSync(out, { recursive: true, force: true });
+fs.mkdirSync(out, { recursive: true });
+
+const sha256 = (file) => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+
+// Every file names its photographer, source and licence (invisible XMP: Dublin
+// Core creator and source, IPTC/XMP rights). Visible credit is not required by
+// the Pexels licence; PHOTOS.md gives it anyway.
+const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+const xmpFor = (photo) =>
+  '<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">' +
+  '<rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/" xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/">' +
+  `<dc:creator><rdf:Seq><rdf:li>${esc(photo.source.photographer)}</rdf:li></rdf:Seq></dc:creator>` +
+  `<dc:source>${esc(photo.source.page)}</dc:source>` +
+  `<photoshop:Credit>${esc(photo.source.photographer)} / Pexels</photoshop:Credit>` +
+  `<xmpRights:WebStatement>https://www.pexels.com/license/</xmpRights:WebStatement>` +
+  '<xmpRights:UsageTerms><rdf:Alt><rdf:li xml:lang="x-default">Stock photograph under the Pexels licence, part of the Clearday demonstration website. Not MIT-licensed; not to be redistributed on its own: see PHOTOS.md.</rdf:li></rdf:Alt></xmpRights:UsageTerms>' +
+  '</rdf:Description></rdf:RDF></x:xmpmeta>';
+const registry = {};
+const report = [];
+
+for (const photo of spec.photos) {
+  const file = path.join(masters, photo.master);
+  if (!fs.existsSync(file)) throw new Error(`missing master ${photo.master}`);
+  let image = sharp(file).rotate();
+  // Non-generative retouching only: a light blur over a small brand mark or label, in the original's pixels.
+  for (const r of photo.retouch ?? []) {
+    const oriented = await image.toBuffer();
+    const patch = await sharp(oriented).extract({ left: r.left, top: r.top, width: r.width, height: r.height }).blur(r.blur ?? 6).toBuffer();
+    image = sharp(await sharp(oriented).composite([{ input: patch, left: r.left, top: r.top }]).toBuffer());
+  }
+  if (photo.crop) image = sharp(await image.extract(photo.crop).toBuffer());
+  const base = await image.toBuffer({ resolveWithObject: true });
+  const { width, height } = base.info;
+  const widths = photo.widths.filter((w) => w <= width);
+  for (const w of widths) {
+    const h = Math.round((height * w) / width);
+    const resized = sharp(base.data).resize(w, h, { kernel: 'lanczos3' }).withXmp(xmpFor(photo));
+    await resized.clone().avif({ quality: photo.avifQuality ?? 52, effort: 6, chromaSubsampling: '4:2:0' }).toFile(path.join(out, `${photo.id}-${w}.avif`));
+    await resized.clone().webp({ quality: photo.webpQuality ?? 76, effort: 6, smartSubsample: true }).toFile(path.join(out, `${photo.id}-${w}.webp`));
+  }
+  registry[photo.id] = { width, height, widths, alt: photo.alt };
+  report.push({ id: photo.id, master: photo.master, photographer: photo.source.photographer, sha256: sha256(file), size: `${width}×${height}`, widths: widths.join('/') });
+}
+
+const ts =
+  '// Generated by scripts/process-photos.mjs from photos.json — do not edit by hand.\n' +
+  '// The bundled photographs: real stock photographs (Pexels licence, not MIT) — PHOTOS.md.\n' +
+  'export interface BundledPhoto { width: number; height: number; widths: number[]; alt: string }\n' +
+  `export const PHOTOS = ${JSON.stringify(registry, null, 2)} as const satisfies Record<string, BundledPhoto>;\n` +
+  'export type PhotoId = keyof typeof PHOTOS;\n';
+fs.writeFileSync(path.join(starter, 'src', 'site', 'photos.generated.ts'), ts);
+
+let bytes = 0;
+for (const f of fs.readdirSync(out)) bytes += fs.statSync(path.join(out, f)).size;
+console.table(report);
+console.log(`${fs.readdirSync(out).length} files, ${(bytes / 1024 / 1024).toFixed(2)} MB in ${path.relative(process.cwd(), out)}`);

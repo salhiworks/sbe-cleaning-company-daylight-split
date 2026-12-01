@@ -1,0 +1,10 @@
+{
+  "about": "The engine release this website builds with: the exact version, installed from the npm registry and pinned by its integrity (the sha512 npm checks on every install); sha256 is the published tarball's, as the release records it. `npm run verify:engine` checks package.json, package-lock.json and the installed version. Upgrade: run the upgrade steps in README.md.",
+  "package": "@profitstudio/service-business-engine",
+  "version": "1.0.0",
+  "registry": "https://registry.npmjs.org/",
+  "integrity": "sha512-Irlx2xK4zofuI9BFNJqta8s8+508Mvv+Sba5s+ytEGaZXV2lfCOYtY3OuF6Jgkf4d7klBntA3vH8Q1kpwX1P8A==",
+  "sha256": "08a67df09e94a52c7bb21afbd92fe921efc62c8a76cd621a0f4f5d914642d742",
+  "source": "npm",
+  "schema": "1.0.0-beta.1 (migrations 0001–0010)"
+}

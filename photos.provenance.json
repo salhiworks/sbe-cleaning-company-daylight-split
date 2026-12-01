@@ -1,0 +1,549 @@
+{
+  "about": "Provenance of every bundled photograph of cleaning-company-daylight-split: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/cleaning-company-daylight-split/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-26",
+  "originals": [
+    {
+      "master": "pexels-6523291.jpg",
+      "source": "pexels",
+      "pexelsId": 6523291,
+      "page": "https://www.pexels.com/photo/large-modern-apartment-with-soft-sofa-and-tv-6523291/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6523291/pexels-photo-6523291.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "a0ebe12d3d8bfc81850c4a40e8c3d99648936ee91c2523d570fde5bb499885bc",
+      "generated": false,
+      "uses": [
+        {
+          "id": "threshold-home",
+          "crop": {
+            "left": 300,
+            "top": 412,
+            "width": 6000,
+            "height": 4500
+          },
+          "retouch": [
+            {
+              "left": 1690,
+              "top": 400,
+              "width": 150,
+              "height": 100,
+              "blur": 8,
+              "why": "small brand mark on the air-conditioning unit"
+            }
+          ],
+          "alt": "A bright open-plan living room: a grey corner sofa with blue cushions, pale wood floor and a white kitchen at the far end."
+        }
+      ]
+    },
+    {
+      "master": "pexels-36631700.jpg",
+      "source": "pexels",
+      "pexelsId": 36631700,
+      "page": "https://www.pexels.com/photo/modern-open-office-space-with-cubicles-36631700/",
+      "photographer": "DOAN THANH BINH",
+      "photographerProfile": "https://www.pexels.com/@doan-thanh-binh-2147604563/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/36631700/pexels-photo-36631700.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 5705,
+      "height": 3719,
+      "sha256": "f6bc207c31875a65389bf5a07e47a39e2222c6dd2a7a31e6e4cf6e37111d4c22",
+      "generated": false,
+      "uses": [
+        {
+          "id": "threshold-work",
+          "crop": {
+            "left": 0,
+            "top": 450,
+            "width": 4359,
+            "height": 3269
+          },
+          "retouch": [
+            {
+              "left": 3800,
+              "top": 1090,
+              "width": 170,
+              "height": 95,
+              "blur": 8,
+              "why": "lettering of an exit sign"
+            },
+            {
+              "left": 2470,
+              "top": 1630,
+              "width": 80,
+              "height": 50,
+              "blur": 8,
+              "why": "small printed sign on a door"
+            },
+            {
+              "left": 2775,
+              "top": 1675,
+              "width": 70,
+              "height": 45,
+              "blur": 8,
+              "why": "small printed sign on a door"
+            }
+          ],
+          "alt": "A bright open-plan office of empty desks in pale wood and frosted-glass screens, with black chairs, ceiling lights and windows at the far end."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6794970.jpg",
+      "source": "pexels",
+      "pexelsId": 6794970,
+      "page": "https://www.pexels.com/photo/open-space-office-with-tables-6794970/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6794970/pexels-photo-6794970.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7277,
+      "height": 4898,
+      "sha256": "965ac43b5456e3523c3a85240a077c55b8636600c9b69308dad42394f287ce87",
+      "generated": false,
+      "uses": [
+        {
+          "id": "office-open",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 7277,
+            "height": 4851
+          },
+          "retouch": [
+            {
+              "left": 2230,
+              "top": 3070,
+              "width": 110,
+              "height": 90,
+              "blur": 6,
+              "why": "small maker’s tag on a chair back"
+            },
+            {
+              "left": 5280,
+              "top": 3130,
+              "width": 120,
+              "height": 90,
+              "blur": 6,
+              "why": "small maker’s tag on a chair back"
+            }
+          ],
+          "alt": "An empty, daylit office with white desks and blue chairs, a deep blue wall on one side and tall windows on the other."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6794928.jpg",
+      "source": "pexels",
+      "pexelsId": 6794928,
+      "page": "https://www.pexels.com/photo/modern-workspace-with-desks-and-chairs-6794928/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6794928/pexels-photo-6794928.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7258,
+      "height": 4846,
+      "sha256": "a17ac5385f63ef133d6dc6db40eaf11e7ad420934b01a1dd7abd39bf3ce69c01",
+      "generated": false,
+      "uses": [
+        {
+          "id": "office-room",
+          "crop": {
+            "left": 0,
+            "top": 400,
+            "width": 6000,
+            "height": 4000
+          },
+          "retouch": [],
+          "alt": "A narrow office room with white desks along both walls, blue chairs and a window onto trees."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6180740.jpg",
+      "source": "pexels",
+      "pexelsId": 6180740,
+      "page": "https://www.pexels.com/photo/light-room-with-table-and-chairs-near-whiteboard-6180740/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6180740/pexels-photo-6180740.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "e620aba8bab45b9c4fcb2d766eecba162e54df38e91c555f26b3e208e7368053",
+      "generated": false,
+      "uses": [
+        {
+          "id": "meeting-room",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 2700,
+              "top": 1650,
+              "width": 220,
+              "height": 70,
+              "blur": 10,
+              "why": "maker's logo on the whiteboard"
+            },
+            {
+              "left": 4940,
+              "top": 2850,
+              "width": 150,
+              "height": 50,
+              "blur": 10,
+              "why": "maker's logo on the whiteboard's pen tray"
+            }
+          ],
+          "alt": "A white meeting room: a long white table with red chairs, a blank whiteboard and a glass-block wall on one side."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6684752.jpg",
+      "source": "pexels",
+      "pexelsId": 6684752,
+      "page": "https://www.pexels.com/photo/a-person-wiping-a-table-6684752/",
+      "photographer": "Kampus Production",
+      "photographerProfile": "https://www.pexels.com/@kampus/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6684752/pexels-photo-6684752.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 6016,
+      "height": 4016,
+      "sha256": "f0210852ee60c80224dff1ab04966cdef03692a9bd4f6e742b3241b80604858f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "wiping-table",
+          "crop": null,
+          "retouch": [],
+          "alt": "A hand wiping a pale table top with a grey microfibre cloth."
+        }
+      ]
+    },
+    {
+      "master": "pexels-9462229.jpg",
+      "source": "pexels",
+      "pexelsId": 9462229,
+      "page": "https://www.pexels.com/photo/person-cleaning-the-handle-of-a-cabinet-9462229/",
+      "photographer": "Liliana Drew",
+      "photographerProfile": "https://www.pexels.com/@liliana-drew/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/9462229/pexels-photo-9462229.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 4000,
+      "height": 6000,
+      "sha256": "454d1ed3a6abb6492e70166637a71344e233b23918f05ad12d5b0feef7c3c970",
+      "generated": false,
+      "uses": [
+        {
+          "id": "cabinet-handles",
+          "crop": {
+            "left": 0,
+            "top": 1100,
+            "width": 2450,
+            "height": 1838
+          },
+          "retouch": [],
+          "alt": "A hand with a blue cloth wiping the handles of white kitchen cabinets above a tiled splashback."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7031621.jpg",
+      "source": "pexels",
+      "pexelsId": 7031621,
+      "page": "https://www.pexels.com/photo/empty-room-with-balcony-and-parquet-floor-7031621/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7031621/pexels-photo-7031621.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "eda2697cbf8e7c8b7e8823eb80069a379cd7051cf06a6757c2e87b5bbbb92f57",
+      "generated": false,
+      "uses": [
+        {
+          "id": "empty-room",
+          "crop": null,
+          "retouch": [],
+          "alt": "An empty, freshly finished room with white walls, a dark wood floor and a tall glass door onto a garden."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7203788.jpg",
+      "source": "pexels",
+      "pexelsId": 7203788,
+      "page": "https://www.pexels.com/photo/pile-of-cardboard-boxes-scattered-on-floor-during-relocation-7203788/",
+      "photographer": "SHVETS production",
+      "photographerProfile": "https://www.pexels.com/@shvets-production/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7203788/pexels-photo-7203788.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 6240,
+      "height": 4160,
+      "sha256": "8aa81093a243789df7fff0fd4b526f1d62fdc16816b8844c9fcb04993bac1a3b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "moving-boxes",
+          "crop": null,
+          "retouch": [],
+          "alt": "Plain cardboard moving boxes, some open, on a concrete floor in an empty white room."
+        }
+      ]
+    },
+    {
+      "master": "pexels-11660580.jpg",
+      "source": "pexels",
+      "pexelsId": 11660580,
+      "page": "https://www.pexels.com/photo/stairwell-in-a-building-11660580/",
+      "photographer": "adrian vieriu",
+      "photographerProfile": "https://www.pexels.com/@printexstar/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/11660580/pexels-photo-11660580.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 4800,
+      "height": 3200,
+      "sha256": "f3696ae17d4e9a925fca2d5f29fe2e393d4ad0cb90c2722f0c303896917a8c5e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "stairwell",
+          "crop": null,
+          "retouch": [],
+          "alt": "A bright stairwell with white walls, speckled terrazzo steps and black handrails."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8146331.jpg",
+      "source": "pexels",
+      "pexelsId": 8146331,
+      "page": "https://www.pexels.com/photo/an-empty-hallway-with-white-walls-8146331/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8146331/pexels-photo-8146331.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7369,
+      "height": 4917,
+      "sha256": "3bbb56cca792e9dfd1ef7a3d627283fb2e1add734e16b73886daef6e7835e32e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "building-corridor",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 2370,
+              "top": 1570,
+              "width": 45,
+              "height": 50,
+              "blur": 6,
+              "why": "small maker's badge on a front door"
+            }
+          ],
+          "alt": "A long, white shared corridor in a block of flats, with a wood-effect floor and wooden front doors."
+        }
+      ]
+    },
+    {
+      "master": "pexels-9908376.jpg",
+      "source": "pexels",
+      "pexelsId": 9908376,
+      "page": "https://www.pexels.com/photo/renovation-of-an-apartmetn-flat-9908376/",
+      "photographer": "Pietro Greco",
+      "photographerProfile": "https://www.pexels.com/@pietro-greco-121964256/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/9908376/pexels-photo-9908376.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 3648,
+      "height": 2736,
+      "sha256": "2da5e285652308bd463691014bc10e7eb5fe122856c4bd00060ecf2eaa97200f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "after-builders",
+          "crop": {
+            "left": 200,
+            "top": 0,
+            "width": 2867,
+            "height": 2150
+          },
+          "retouch": [
+            {
+              "left": 2280,
+              "top": 470,
+              "width": 130,
+              "height": 200,
+              "blur": 8,
+              "why": "maker’s label on the air-conditioning unit"
+            },
+            {
+              "left": 1960,
+              "top": 540,
+              "width": 90,
+              "height": 90,
+              "blur": 8,
+              "why": "energy label on the air-conditioning unit"
+            }
+          ],
+          "alt": "A room at the end of building work: a step ladder, floor protection and offcuts on a new wooden floor, one wall painted yellow."
+        }
+      ]
+    },
+    {
+      "master": "pexels-10574049.jpg",
+      "source": "pexels",
+      "pexelsId": 10574049,
+      "page": "https://www.pexels.com/photo/bottle-of-soap-and-brush-on-white-background-10574049/",
+      "photographer": "Ron Lach",
+      "photographerProfile": "https://www.pexels.com/@ron-lach/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/10574049/pexels-photo-10574049.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "e8123238880c91fc88101a5bfc247de6e9ccbdd89fcd9325ca2866953e351acf",
+      "generated": false,
+      "uses": [
+        {
+          "id": "soap-and-brush",
+          "crop": null,
+          "retouch": [],
+          "alt": "A white ceramic soap dispenser and a wooden dish brush on a white stand."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6890395.jpg",
+      "source": "pexels",
+      "pexelsId": 6890395,
+      "page": "https://www.pexels.com/photo/modern-studio-apartment-with-white-furniture-and-mirror-in-sunlight-6890395/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6890395/pexels-photo-6890395.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "0c7a10bfe00efc17e1c573b21cd46569c3bfd72c6dcc1c2fd32cfaebeab5e52a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "studio-flat",
+          "crop": {
+            "left": 420,
+            "top": 1300,
+            "width": 4280,
+            "height": 3424
+          },
+          "retouch": [],
+          "alt": "A small white studio flat with a wooden breakfast table, two white stools and a compact kitchen beyond."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6890396.jpg",
+      "source": "pexels",
+      "pexelsId": 6890396,
+      "page": "https://www.pexels.com/photo/minimalist-white-furniture-in-small-kitchen-with-wooden-details-6890396/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6890396/pexels-photo-6890396.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "7ba3ff55be34100445c5e59f936f3a362e5dd68cdf80d14c23900eb3ab48025f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "studio-kitchen",
+          "crop": null,
+          "retouch": [],
+          "alt": "A compact white kitchen with a tiled splashback, wooden utensils on a rail and an induction hob."
+        }
+      ]
+    },
+    {
+      "master": "pexels-19899084.jpg",
+      "source": "pexels",
+      "pexelsId": 19899084,
+      "page": "https://www.pexels.com/photo/empty-kitchen-interior-with-white-furniture-19899084/",
+      "photographer": "Lisa Anna",
+      "photographerProfile": "https://www.pexels.com/@lisa-anna-901356985/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/19899084/pexels-photo-19899084.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 5999,
+      "height": 4000,
+      "sha256": "8791d989a71b9f56ec6a51a14f91db91d7dd2cc81ab3e0db437c0607c2596ba2",
+      "generated": false,
+      "uses": [
+        {
+          "id": "galley-kitchen",
+          "crop": null,
+          "retouch": [],
+          "alt": "A bright galley kitchen with wooden worktops, a white cooker and a window seat with blue cushions."
+        }
+      ]
+    },
+    {
+      "master": "pexels-19899089.jpg",
+      "source": "pexels",
+      "pexelsId": 19899089,
+      "page": "https://www.pexels.com/photo/white-walls-and-wardrobe-in-bedroom-19899089/",
+      "photographer": "Lisa Anna",
+      "photographerProfile": "https://www.pexels.com/@lisa-anna-901356985/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/19899089/pexels-photo-19899089.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 5999,
+      "height": 4000,
+      "sha256": "73282929c4237a6bf56b54322b84d7b49dabfcaae29ea7d50cebefc4e1dcc634",
+      "generated": false,
+      "uses": [
+        {
+          "id": "white-bedroom",
+          "crop": null,
+          "retouch": [],
+          "alt": "A white bedroom with a made bed, a tall white wardrobe and a window with plants on the sill."
+        }
+      ]
+    },
+    {
+      "master": "pexels-35527001.jpg",
+      "source": "pexels",
+      "pexelsId": 35527001,
+      "page": "https://www.pexels.com/photo/minimalist-modern-bathroom-with-white-tiles-35527001/",
+      "photographer": "Peter Vang",
+      "photographerProfile": "https://www.pexels.com/@peter-vang-2157328093/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/35527001/pexels-photo-35527001.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7680,
+      "height": 4320,
+      "sha256": "6d4a4e92a35e907c5dc89aa636eb8c9da31c984d2843fcd6aa078072e1564584",
+      "generated": false,
+      "uses": [
+        {
+          "id": "tiled-bathroom",
+          "crop": null,
+          "retouch": [],
+          "alt": "A bathroom with large white wall tiles, a bath with a floral shower curtain, a white basin and a marble-effect floor."
+        }
+      ]
+    }
+  ]
+}
